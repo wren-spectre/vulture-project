@@ -1,0 +1,22 @@
+Windows Registry Editor Version 5.00
+
+; ============================================================
+;  Vulture Custom URI Scheme 등록 파일
+;  이 파일을 더블클릭하면 vulture:// 프로토콜이 Windows에 등록됩니다.
+;  브라우저에서 vulture://launch?<경로> URL을 클릭하면
+;  launcher.bat이 실행되어 해당 앱을 엽니다.
+; ============================================================
+
+[HKEY_CLASSES_ROOT\vulture]
+@="URL:Vulture Protocol"
+"URL Protocol"=""
+
+[HKEY_CLASSES_ROOT\vulture\DefaultIcon]
+@="C:\\Users\\eekcl\\wren-works\\vulture-project\\launcher.bat,0"
+
+[HKEY_CLASSES_ROOT\vulture\shell]
+
+[HKEY_CLASSES_ROOT\vulture\shell\open]
+
+[HKEY_CLASSES_ROOT\vulture\shell\open\command]
+@="\"C:\\Users\\eekcl\\wren-works\\vulture-project\\launcher.bat\" \"%1\""

@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Collection of Links to Internal Websites and Software — vultures" />
+    <title>vultures</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+    <div id="app">
+
+        <!-- ── Header ── -->
+        <header id="header">
+            <h1>
+                vultures <span class="dot"></span>
+            </h1>
+            <span id="result-count">–</span>
+        </header>
+
+        <!-- ── Search Area ── -->
+        <section id="search-area" aria-label="Search">
+            <div id="search-wrapper">
+                <input id="search-input" type="text" autocomplete="off" autocorrect="off" spellcheck="false"
+                    placeholder="Search by name or tag…" aria-label="Search sites" />
+                <div id="search-hint">
+                    <button id="btn-clear" aria-label="Clear search" title="Clear search (ESC)">✕</button>
+                    <kbd id="slash-badge">/</kbd>
+                </div>
+            </div>
+        </section>
+
+        <!-- ── Main Grid ── -->
+        <main id="links-grid" role="list" aria-label="Links list">
+            <!-- Empty State -->
+            <div id="empty-state" role="status">
+                <span class="empty-icon">🔍</span>
+                <p>No results found.</p>
+            </div>
+            <!-- Cards injected by app.js -->
+        </main>
+
+        <!-- ── Footer ── -->
+        <footer id="footer">
+            vultures v1.0 — Edit entries in sites.js
+        </footer>
+
+    </div>
+
+    <!-- ── Toast Container ── -->
+    <div id="toast-container" role="alert" aria-live="polite"></div>
+
+    <!-- ── Data (inline JS, works on file://) ── -->
+    <script src="sites.js"></script>
+    <!-- ── App Logic ── -->
+    <script src="app.js"></script>
+
+</body>
+
+</html>
