@@ -86,22 +86,6 @@ const SITES_DATA = [
         color: "#0052cc"
     },
     {
-        name: "계측기 관리",
-        url: "https://example.com/instrument",
-        tags: ["계측", "관리", "설비", "equipment"],
-        logo: "",
-        type: "web",
-        color: "#546e7a"
-    },
-    {
-        name: "EES 시스템",
-        url: "https://example.com/ees",
-        tags: ["EES", "사내", "시스템", "internal"],
-        logo: "",
-        type: "web",
-        color: "#00838f"
-    },
-    {
         name: "AWS Console",
         url: "https://aws.amazon.com/console",
         tags: ["클라우드", "cloud", "AWS", "인프라"],
